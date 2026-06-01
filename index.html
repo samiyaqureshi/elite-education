@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Education - Study Medicine in Russia</title>
+    <meta name="description" content="Elite Education - Your Trusted Study Abroad Partner. Official Admission Partners for Russian Medical Universities.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00204a',
+                        accent: '#D4AF37',
+                        bglight: '#F7F9FC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'gold': '0 4px 14px 0 rgba(212, 175, 55, 0.39)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hover-scale {
+            transition: all 0.3s ease-in-out;
+        }
+        .hover-scale:hover {
+            transform: scale(1.03);
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+        .accordion-btn.active .icon-plus {
+            transform: rotate(45deg);
+        }
+        .icon-plus {
+            transition: transform 0.3s ease;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-white antialiased">
+
+    <!-- 1. Global Navigation Bar -->
+    <div class="fixed w-full top-0 z-50">
+        <!-- Marquee Announcement Bar -->
+        <div class="bg-primary text-white text-xs py-1.5 overflow-hidden flex items-center border-b border-white/10">
+            <div class="animate-marquee whitespace-nowrap flex space-x-8 w-max">
+                <span>🚨 September Intake is NOW OPEN for Top Russian Medical Universities!</span>
+                <span>•</span>
+                <span>📞 Call +91 80827 77425 for Free Consultation — Mon to Sat, 10 AM to 7 PM IST.</span>
+                <span>•</span>
+                <span>🏆 Elite Education — Your Trusted Study Abroad Partner</span>
+                <span>•</span>
+                <span>🚨 September Intake is NOW OPEN for Top Russian Medical Universities!</span>
+                <span>•</span>
+                <span>📞 Call +91 80827 77425 for Free Consultation — Mon to Sat, 10 AM to 7 PM IST.</span>
+                <span>•</span>
+                <span>🏆 Elite Education — Your Trusted Study Abroad Partner</span>
+            </div>
+        </div>
+        
+        <!-- Contact Info Bar (Desktop only) -->
+        <div class="bg-gray-900 text-gray-300 text-xs hidden md:block border-b border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-2">
+                <div class="flex items-center space-x-6">
+                    <a href="tel:+918082777425" class="flex items-center hover:text-white transition-colors">
+                        <svg class="w-3.5 h-3.5 mr-1.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        +91 80827 77425
+                    </a>
+                    <a href="mailto:info@eliteducation.in" class="flex items-center hover:text-white transition-colors">
+                        <svg class="w-3.5 h-3.5 mr-1.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        info@eliteducation.in
+                    </a>
+                    <span class="text-gray-600">|</span>
+                    <span>Mon-Sat · 10am - 7pm IST</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#home" class="flex items-center rounded-md border border-white/20 bg-white p-1 hover:bg-gray-100 transition-colors">
+                        <img src="images/logo.png" alt="Elite Education logo" class="h-6 w-auto object-contain">
+                    </a>
+                    <a href="https://www.instagram.com/_elite_education" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.5 2.25a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm-4.25 1.5a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5z"/></svg>
+                    </a>
+                    <span class="text-gray-600">|</span>
+                    <a href="#contact" class="flex items-center bg-gray-800 hover:bg-gray-700 text-accent text-[10px] font-bold px-3 py-1.5 rounded-full transition-colors uppercase tracking-wider">
+                        Book Consultation →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <header class="w-full bg-white/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer space-x-3">
+                    <img src="images/logo.png" alt="Elite Education logo" class="h-14 w-auto object-contain rounded-md border border-gray-200 shadow-sm">
+                    <div class="hidden sm:flex flex-col leading-tight">
+                        <span class="font-serif text-2xl font-bold text-primary tracking-wide">ELITE</span>
+                        <span class="font-sans text-xs font-semibold text-accent uppercase tracking-widest">Education</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-accent font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-accent font-medium transition-colors">About Us</a>
+                    <a href="#universities" class="text-gray-700 hover:text-accent font-medium transition-colors">Top Universities</a>
+                    <a href="#process" class="text-gray-700 hover:text-accent font-medium transition-colors">Admission Process</a>
+                    <a href="#faq" class="text-gray-700 hover:text-accent font-medium transition-colors">FAQ</a>
+                </nav>
+                
+                <!-- CTA -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contact" class="bg-primary text-accent px-6 py-2.5 rounded-sm font-semibold hover:bg-accent hover:text-primary transition-colors hover-scale">
+                        Book Free Consultation
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-primary hover:text-accent focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Nav (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block px-3 py-2 text-primary font-medium">Home</a>
+                <a href="#about" class="block px-3 py-2 text-primary font-medium">About Us</a>
+                <a href="#universities" class="block px-3 py-2 text-primary font-medium">Universities</a>
+                <a href="#process" class="block px-3 py-2 text-primary font-medium">Process</a>
+                <a href="#faq" class="block px-3 py-2 text-primary font-medium">FAQ</a>
+                <a href="#contact" class="block mt-4 px-3 py-2 bg-primary text-accent font-semibold rounded-sm mx-4">Consultation</a>
+            </div>
+        </div>
+    </header>
+    </div>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative pt-48 pb-20 lg:pt-56 lg:pb-28 overflow-hidden bg-bglight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <!-- Content Left -->
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                    <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-accent bg-accent/10 mb-6">
+                        <span class="text-sm font-semibold text-accent uppercase tracking-wider">Official Admission Partners</span>
+                    </div>
+                    <h1 class="text-4xl tracking-tight font-serif font-bold text-primary sm:text-5xl md:text-6xl lg:leading-tight">
+                        Your Dream of Studying Medicine Abroad, <span class="text-accent">Perfectly Executed</span>.
+                    </h1>
+                    <p class="mt-4 text-base text-gray-600 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                        Elite Education provides a transparent, 6-year end-to-end support system. From direct university admissions to local residency assistance in Russia, we ensure excellence every step of the way.
+                    </p>
+                    <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0 flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-sm text-primary bg-accent hover:bg-yellow-500 hover:shadow-gold transition-all duration-300 md:py-4 md:text-lg">
+                            Book Free Consultation
+                        </a>
+                        <a href="#universities" class="inline-flex items-center justify-center px-8 py-3 border-2 border-primary text-base font-medium rounded-sm text-primary bg-transparent hover:bg-primary hover:text-white transition-all duration-300 md:py-4 md:text-lg">
+                            Explore Universities
+                        </a>
+                    </div>
+                </div>
+                <!-- Content Right -->
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center">
+                    <div class="relative mx-auto w-full rounded-lg shadow-2xl lg:max-w-md border-4 border-accent p-2 bg-white">
+                        <img class="w-full rounded-sm object-cover" src="hero_image.png" alt="Medical students studying abroad in Russia">
+                        <!-- Decorative element -->
+                        <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-accent/20 rounded-full blur-2xl z-[-1]"></div>
+                        <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-full blur-2xl z-[-1]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Quick Statistics Ribbon -->
+    <section class="bg-primary py-8 border-y-4 border-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-4 text-center sm:grid-cols-4 lg:gap-8">
+                <div class="flex flex-col p-4">
+                    <span class="text-3xl font-serif font-bold text-accent">100+</span>
+                    <span class="mt-2 text-sm font-medium text-white uppercase tracking-wide">Successful Placements</span>
+                </div>
+                <div class="flex flex-col p-4 border-l border-white/20">
+                    <span class="text-3xl font-serif font-bold text-accent">24/7</span>
+                    <span class="mt-2 text-sm font-medium text-white uppercase tracking-wide">Student Support</span>
+                </div>
+                <div class="flex flex-col p-4 sm:border-l border-white/20">
+                    <span class="text-3xl font-serif font-bold text-accent">6 Years</span>
+                    <span class="mt-2 text-sm font-medium text-white uppercase tracking-wide">Continuous Support</span>
+                </div>
+                <div class="flex flex-col p-4 border-l border-white/20">
+                    <span class="text-3xl font-serif font-bold text-accent">100%</span>
+                    <span class="mt-2 text-sm font-medium text-white uppercase tracking-wide">Admission Transparency</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Top Russian Universities Showcase -->
+    <section id="universities" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-accent font-semibold tracking-wide uppercase">Premium Institutions</h2>
+                <p class="mt-2 text-3xl leading-8 font-serif font-bold tracking-tight text-primary sm:text-4xl">Top Russian Medical Universities</p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">Discover MCI & WHO approved universities offering world-class infrastructure and affordable tuition.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <button type="button" data-university="perm" class="group w-full text-left bg-white rounded-lg border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden focus:outline-none focus:ring-2 focus:ring-accent">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition duration-300"></div>
+                        <img src="images/perm.png" class="w-full h-full object-cover" alt="Perm State Medical University campus">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2 font-serif">Perm State Medical University</h3>
+                        <p class="text-gray-600 text-sm mb-4">Top choice for affordable MBBS with strong clinical exposure.</p>
+                        <span class="inline-flex items-center text-accent font-semibold hover:text-primary transition-colors">
+                            Read More
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+
+                <button type="button" data-university="mari" class="group w-full text-left bg-white rounded-lg border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden focus:outline-none focus:ring-2 focus:ring-accent">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition duration-300"></div>
+                        <img src="images/mari.png" class="w-full h-full object-cover" alt="Mari State Medical University campus">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2 font-serif">Mari State Medical University</h3>
+                        <p class="text-gray-600 text-sm mb-4">Known for excellent FMGE support and student-focused teaching.</p>
+                        <span class="inline-flex items-center text-accent font-semibold hover:text-primary transition-colors">
+                            Read More
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+
+                <button type="button" data-university="tver" class="group w-full text-left bg-white rounded-lg border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden focus:outline-none focus:ring-2 focus:ring-accent">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition duration-300"></div>
+                        <img src="images/tver.png" class="w-full h-full object-cover" alt="Tver State Medical University campus">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2 font-serif">Tver State Medical University</h3>
+                        <p class="text-gray-600 text-sm mb-4">Modern campus near Moscow with strong practical training.</p>
+                        <span class="inline-flex items-center text-accent font-semibold hover:text-primary transition-colors">
+                            Read More
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+
+                <button type="button" data-university="orenburg" class="group w-full text-left bg-white rounded-lg border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden focus:outline-none focus:ring-2 focus:ring-accent">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition duration-300"></div>
+                        <img src="images/orenburg.png" class="w-full h-full object-cover" alt="Orenburg State Medical University campus">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2 font-serif">Orenburg State Medical University</h3>
+                        <p class="text-gray-600 text-sm mb-4">Globally recognized degree with strong practical focus.</p>
+                        <span class="inline-flex items-center text-accent font-semibold hover:text-primary transition-colors">
+                            Read More
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+
+                <button type="button" data-university="pskov" class="group w-full text-left bg-white rounded-lg border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden focus:outline-none focus:ring-2 focus:ring-accent">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition duration-300"></div>
+                        <img src="images/pskov.png" class="w-full h-full object-cover" alt="Pskov State Medical University campus">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2 font-serif">Pskov State Medical University</h3>
+                        <p class="text-gray-600 text-sm mb-4">Affordable and secure campus life with good student support.</p>
+                        <span class="inline-flex items-center text-accent font-semibold hover:text-primary transition-colors">
+                            Read More
+                            <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+            </div>
+
+            <div id="university-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/70 p-4 sm:p-6">
+                <div class="relative mx-auto my-6 min-h-[90vh] w-full max-w-7xl overflow-hidden rounded-[2rem] bg-white shadow-2xl">
+                    <button id="modal-close" type="button" class="absolute right-5 top-5 z-20 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-primary shadow-md hover:bg-gray-100 focus:outline-none">×</button>
+                    <div class="grid min-h-[90vh] gap-6 lg:grid-cols-[1.2fr_1fr]">
+                        <div class="h-full">
+                            <img id="modal-image" class="h-full w-full object-cover" src="" alt="University campus image">
+                        </div>
+                        <div class="p-10">
+                            <span id="modal-label" class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">University</span>
+                            <h3 id="modal-title" class="mt-4 text-3xl font-extrabold font-serif text-primary"></h3>
+                            <p id="modal-description" class="mt-5 text-gray-600 leading-relaxed"></p>
+
+                            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                                <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                    <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                    <p id="modal-tuition" class="mt-3 text-2xl font-bold text-primary"></p>
+                                </div>
+                                <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                    <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                    <p id="modal-hostel" class="mt-3 text-2xl font-bold text-primary"></p>
+                                </div>
+                                <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50 sm:col-span-2">
+                                    <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Total 6-year Cost</p>
+                                    <p id="modal-total" class="mt-3 text-2xl font-bold text-primary"></p>
+                                </div>
+                            </div>
+
+                            <div class="mt-8">
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul id="modal-highlights" class="mt-3 space-y-2 text-gray-600 list-disc list-inside"></ul>
+                            </div>
+
+                            <div class="mt-8">
+                                <h4 class="text-lg font-semibold text-primary">Additional University Details</h4>
+                                <ul id="modal-details" class="mt-3 space-y-2 text-gray-600 list-disc list-inside"></ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.1 Detailed University Profiles, Fees & Accommodation -->
+    <section class="py-24 bg-bglight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <p class="text-base text-accent font-semibold tracking-wide uppercase">Complete MBBS information</p>
+                <h2 class="mt-4 text-4xl font-extrabold font-serif text-primary sm:text-5xl">Detailed University Profiles for Indian Students</h2>
+                <p class="mt-4 max-w-3xl mx-auto text-xl text-gray-600">Everything you need on eligibility, tuition, hostel life, campus facilities, recognition, and living expenses for top Russian medical universities.</p>
+            </div>
+
+            <div class="space-y-20">
+                <!-- Perm State Medical University -->
+                <article id="perm" class="hidden grid gap-8 lg:grid-cols-2 items-center bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1544441891-7f0667d65384?auto=format&fit=crop&w=1200&q=80" alt="Perm State Medical University campus" class="w-full h-96 object-cover">
+                    <div class="p-10">
+                        <span class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">Perm State Medical University</span>
+                        <h3 class="mt-4 text-3xl font-extrabold font-serif text-primary">6-year MBBS with strong clinical training</h3>
+                        <p class="mt-5 text-gray-600 leading-relaxed">Established in 1916, Perm State Medical University is one of Russia's oldest and most respected medical schools. It is recognized by WHO, NMC, and offers an English-medium curriculum with modern laboratories, integrated FMGE coaching, and clinical rotations in affiliated hospitals.</p>
+
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹4 - 5 Lakh / year</p>
+                            </div>
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹10,000 - 15,000 / month</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-4">
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Accommodation</h4>
+                                <p class="mt-2 text-gray-600">University hostels provide furnished double rooms, hot water, heating, Wi-Fi, cafeteria meals, laundry, and security. Private apartments and studio options are also available near campus for senior students.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul class="mt-3 space-y-2 text-gray-600 list-disc list-inside">
+                                    <li>Recognized by NMC & WHO.</li>
+                                    <li>FMGE/NEXT support from first year.</li>
+                                    <li>International student welfare office.</li>
+                                    <li>Full campus medical facilities and sports center.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mari State Medical University -->
+                <article id="mari" class="hidden grid gap-8 lg:grid-cols-2 items-center bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 lg:flex-row-reverse">
+                    <img src="https://images.unsplash.com/photo-1600185365709-4fbb26fcf2d3?auto=format&fit=crop&w=1200&q=80" alt="Mari State Medical University campus" class="w-full h-96 object-cover">
+                    <div class="p-10">
+                        <span class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">Mari State Medical University</span>
+                        <h3 class="mt-4 text-3xl font-extrabold font-serif text-primary">Affordable MBBS with high FMGE success</h3>
+                        <p class="mt-5 text-gray-600 leading-relaxed">Mari State Medical University is known for strong exam preparation and an excellent track record for Indian students. The university offers well-structured classroom learning, practical lab sessions, and affordable campus living in a secure, student-friendly city.</p>
+
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹4 - 5 Lakh / year</p>
+                            </div>
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹10,000 - 15,000 / month</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-4">
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Accommodation</h4>
+                                <p class="mt-2 text-gray-600">Students enjoy safe hostel blocks with common kitchens, study rooms, medical help desk, and transport connectivity. Shared flats near the university are recommended for students seeking more privacy.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul class="mt-3 space-y-2 text-gray-600 list-disc list-inside">
+                                    <li>English-medium MBBS program.</li>
+                                    <li>Excellent readmission support for FMGE.</li>
+                                    <li>Low living cost and student-friendly environment.</li>
+                                    <li>Practical training via university clinics.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tver State Medical University -->
+                <article id="tver" class="hidden grid gap-8 lg:grid-cols-2 items-center bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Tver State Medical University building" class="w-full h-96 object-cover">
+                    <div class="p-10">
+                        <span class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">Tver State Medical University</span>
+                        <h3 class="mt-4 text-3xl font-extrabold font-serif text-primary">Modern campus, strong clinical exposure</h3>
+                        <p class="mt-5 text-gray-600 leading-relaxed">Tver State Medical University offers a modern medical campus with strong doctoral faculty and advanced clinical partnerships. Located close to Moscow, it provides international students with excellent research facilities and competitive living options.</p>
+
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹4.2 - 5 Lakh / year</p>
+                            </div>
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹10,000 - 15,000 / month</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-4">
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Accommodation</h4>
+                                <p class="mt-2 text-gray-600">Campus hostels have single and shared rooms, central heating, secure entry, and communal cooking areas. Students can opt for private apartments near Tver city center with access to local cafes and retail shops.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul class="mt-3 space-y-2 text-gray-600 list-disc list-inside">
+                                    <li>Close to Moscow for transfer and exposure.</li>
+                                    <li>High-tech labs and medical equipment.</li>
+                                    <li>Dedicated Indian student support cell.</li>
+                                    <li>Hostel and health insurance assistance.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Orenburg State Medical University -->
+                <article id="orenburg" class="hidden grid gap-8 lg:grid-cols-2 items-center bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 lg:flex-row-reverse">
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80" alt="Orenburg State Medical University campus" class="w-full h-96 object-cover">
+                    <div class="p-10">
+                        <span class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">Orenburg State Medical University</span>
+                        <h3 class="mt-4 text-3xl font-extrabold font-serif text-primary">Globally recognized degree with practical focus</h3>
+                        <p class="mt-5 text-gray-600 leading-relaxed">Orenburg State Medical University is favored for its strong practical exposure, international accreditation, and structured English program. The university offers medical students a clear pathway to PG opportunities abroad and excellent support for Indian learners.</p>
+
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹4 - 5 Lakh / year</p>
+                            </div>
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹10,000 - 15,000 / month</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-4">
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Accommodation</h4>
+                                <p class="mt-2 text-gray-600">Hostels include furnished rooms, study lounges, internet, meal plan options, and 24/7 security. On-ground support helps international students settle quickly and access local healthcare services.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul class="mt-3 space-y-2 text-gray-600 list-disc list-inside">
+                                    <li>Strong clinical exposure from early semesters.</li>
+                                    <li>Recognized by WHO and major global bodies.</li>
+                                    <li>Affordable living cost with campus safety.</li>
+                                    <li>Regular faculty-led seminars and workshops.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pskov State Medical University -->
+                <article id="pskov" class="hidden grid gap-8 lg:grid-cols-2 items-center bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1?auto=format&fit=crop&w=1200&q=80" alt="Pskov State Medical University campus" class="w-full h-96 object-cover">
+                    <div class="p-10">
+                        <span class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">Pskov State Medical University</span>
+                        <h3 class="mt-4 text-3xl font-extrabold font-serif text-primary">Cost-effective MBBS with secure campus living</h3>
+                        <p class="mt-5 text-gray-600 leading-relaxed">Pskov State Medical University is a strong budget-friendly option for Indian medical students. It provides an English-language MBBS program, safe hostels, and comprehensive support for international applicants.</p>
+
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Tuition Fee</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹4 - 5 Lakh / year</p>
+                            </div>
+                            <div class="rounded-3xl border border-gray-200 p-6 bg-gray-50">
+                                <p class="text-sm uppercase tracking-[0.25em] text-gray-500">Hostel & Mess Fees</p>
+                                <p class="mt-3 text-2xl font-bold text-primary">₹10,000 - 15,000 / month</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 space-y-4">
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Accommodation</h4>
+                                <p class="mt-2 text-gray-600">Secure university hostels include furnished rooms, strong Wi-Fi, shared kitchens, and cafeteria meals. Indian students benefit from affordable local transport and student-friendly services.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-primary">Key Highlights</h4>
+                                <ul class="mt-3 space-y-2 text-gray-600 list-disc list-inside">
+                                    <li>Budget-friendly tuition for Indian students.</li>
+                                    <li>Strong academic support and practical training.</li>
+                                    <li>Well-supported international student services.</li>
+                                    <li>Hostel and meal plan options with local cuisine.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="mt-20 bg-white rounded-3xl shadow-xl border border-gray-100 p-10">
+                <div class="grid gap-8 lg:grid-cols-2">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-primary font-serif">Transparent Fee Structure</h3>
+                        <p class="mt-4 text-gray-600">These figures are indicative for the current intake and help you compare both tuition and accommodation at a glance.</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-500">Fees vary by intake, exchange rate, and university policy. Final package details will be confirmed during counseling and university selection.</p>
+                    </div>
+                </div>
+                <div class="mt-8 overflow-x-auto">
+                    <table class="min-w-full text-left text-sm text-gray-600">
+                        <thead class="bg-primary text-white">
+                            <tr>
+                                <th class="px-5 py-4">University</th>
+                                <th class="px-5 py-4">Tuition / year</th>
+                                <th class="px-5 py-4">Total 6-year Tuition</th>
+                                <th class="px-5 py-4">Hostel / month</th>
+                                <th class="px-5 py-4">Recognition</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-5 py-4 font-semibold text-primary">Perm State Medical University</td>
+                                <td class="px-5 py-4">₹4 - 5 Lakh</td>
+                                <td class="px-5 py-4">₹24 - 30 Lakh</td>
+                                <td class="px-5 py-4">₹10,000 - 15,000</td>
+                                <td class="px-5 py-4">NMC, WHO, ECFMG</td>
+                            </tr>
+                            <tr>
+                                <td class="px-5 py-4 font-semibold text-primary">Mari State Medical University</td>
+                                <td class="px-5 py-4">₹4 - 5 Lakh</td>
+                                <td class="px-5 py-4">₹24 - 30 Lakh</td>
+                                <td class="px-5 py-4">₹10,000 - 15,000</td>
+                                <td class="px-5 py-4">NMC, WHO</td>
+                            </tr>
+                            <tr>
+                                <td class="px-5 py-4 font-semibold text-primary">Tver State Medical University</td>
+                                <td class="px-5 py-4">₹4.2 - 5 Lakh</td>
+                                <td class="px-5 py-4">₹25 - 30 Lakh</td>
+                                <td class="px-5 py-4">₹10,000 - 15,000</td>
+                                <td class="px-5 py-4">NMC, WHO, USMLE</td>
+                            </tr>
+                            <tr>
+                                <td class="px-5 py-4 font-semibold text-primary">Orenburg State Medical University</td>
+                                <td class="px-5 py-4">₹4 - 5 Lakh</td>
+                                <td class="px-5 py-4">₹24 - 30 Lakh</td>
+                                <td class="px-5 py-4">₹10,000 - 15,000</td>
+                                <td class="px-5 py-4">NMC, WHO</td>
+                            </tr>
+                            <tr>
+                                <td class="px-5 py-4 font-semibold text-primary">Pskov State Medical University</td>
+                                <td class="px-5 py-4">₹4 - 5 Lakh</td>
+                                <td class="px-5 py-4">₹24 - 30 Lakh</td>
+                                <td class="px-5 py-4">₹10,000 - 15,000</td>
+                                <td class="px-5 py-4">NMC, WHO</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mt-16 grid gap-8 lg:grid-cols-2">
+                <div class="bg-primary text-white rounded-3xl p-10 shadow-xl">
+                    <h3 class="text-2xl font-extrabold font-serif">Accommodation & Campus Life</h3>
+                    <ul class="mt-6 space-y-4 text-gray-100">
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Secure student hostels with CCTV, housekeeping, and a dedicated wardens team.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Furnished rooms, centralized heating, Wi-Fi, and communal study areas.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Meal plans and dining halls with Indian-friendly food options.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Local transportation, medical insurance support, and 24/7 student care.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-3xl p-10 shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-extrabold font-serif text-primary">What's Included in Our Support</h3>
+                    <ul class="mt-6 space-y-4 text-gray-600">
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>University application and admission letter processing from India.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Visa document preparation, embassy guidance, and travel bookings.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Hostel selection, airport pickup, and on-ground orientation.</li>
+                        <li class="flex gap-3"><span class="mt-1 text-accent">•</span>Ongoing student assistance, local support, and exam prep advisory.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About the Company / Trust Factors -->
+    <section id="about" class="py-20 bg-bglight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="mb-12 lg:mb-0 relative">
+                    <div class="absolute inset-0 bg-accent transform -skew-x-6 rounded-3xl opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop" alt="Counseling session" class="relative rounded-2xl shadow-xl z-10 w-full object-cover h-[500px]">
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl font-extrabold font-serif text-primary tracking-tight sm:text-4xl mb-6">
+                        Why Choose <span class="text-accent">Elite Education</span>?
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        We are not random middle-agent brokers. We are official university admission partners deeply invested in your medical career. Our foundation is built on trust, transparency, and first-hand medical expertise.
+                    </p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-primary font-serif">Doctor-Led Guidance</h3>
+                                <p class="mt-1 text-gray-500">All our top executives hold medical degrees, ensuring you receive elite-level, scientifically backed guidance.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-primary font-serif">Direct University Partnerships</h3>
+                                <p class="mt-1 text-gray-500">We hold official representation rights for top universities, guaranteeing authentic admission letters and no hidden fees.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-primary font-serif">End-to-End Commitment</h3>
+                                <p class="mt-1 text-gray-500">Our job doesn't end at admission. We provide 6 years of continuous support, including visa, travel, hostel setup, and FMGE prep.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Interactive 6-Step Admission Journey -->
+    <section id="process" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold font-serif text-primary sm:text-4xl">Seamless Admission Journey</h2>
+                <p class="mt-4 text-xl text-gray-500">Your path to becoming a doctor in Russia, simplified into 6 clear steps.</p>
+            </div>
+
+            <!-- Vertical Steps for Mobile, Horizontal for Desktop (using grid) -->
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="hidden lg:block absolute top-1/2 left-0 w-full h-1 bg-gray-200 -translate-y-1/2 z-0"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            1
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Check Eligibility</h3>
+                        <p class="text-sm text-gray-500">Requirements validation and marks review.</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            2
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Prepare Docs</h3>
+                        <p class="text-sm text-gray-500">Collate transcripts, passport, and certificates.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            3
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Submit App</h3>
+                        <p class="text-sm text-gray-500">Direct processing to chosen Russian university.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            4
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Get Accepted</h3>
+                        <p class="text-sm text-gray-500">Receive official university admission letter.</p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            5
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Visa Process</h3>
+                        <p class="text-sm text-gray-500">End-to-end embassy clearing support.</p>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="flex flex-col items-center text-center group">
+                        <div class="w-16 h-16 rounded-full bg-white border-4 border-accent text-primary flex items-center justify-center font-bold text-xl mb-4 group-hover:bg-accent group-hover:text-white transition-colors shadow-md">
+                            6
+                        </div>
+                        <h3 class="font-serif font-bold text-primary mb-2">Travel & Settle</h3>
+                        <p class="text-sm text-gray-500">On-ground pickup and hostel orientation in Russia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Dynamic Lead Consultation Form & FAQ -->
+    <section id="contact" class="py-20 bg-bglight border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Left: FAQ Accordion -->
+                <div id="faq">
+                    <h2 class="text-3xl font-extrabold font-serif text-primary mb-8">Frequently Asked Questions</h2>
+                    <div class="space-y-4">
+                        <!-- FAQ Item 1 -->
+                        <div class="border border-gray-200 rounded-md bg-white overflow-hidden shadow-sm">
+                            <button class="accordion-btn w-full px-6 py-4 text-left font-semibold text-primary flex justify-between items-center focus:outline-none">
+                                What is the average cost for MBBS in Russia?
+                                <span class="icon-plus text-accent text-xl leading-none">+</span>
+                            </button>
+                            <div class="accordion-content bg-gray-50 px-6 text-gray-600 text-sm">
+                                <p class="pb-4">The average cost typically ranges from 15 Lakhs to 40 Lakhs INR for the complete 6-year program, depending on the university and location. This generally includes tuition and basic accommodation.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 2 -->
+                        <div class="border border-gray-200 rounded-md bg-white overflow-hidden shadow-sm">
+                            <button class="accordion-btn w-full px-6 py-4 text-left font-semibold text-primary flex justify-between items-center focus:outline-none">
+                                Are the courses taught in English?
+                                <span class="icon-plus text-accent text-xl leading-none">+</span>
+                            </button>
+                            <div class="accordion-content bg-gray-50 px-6 text-gray-600 text-sm">
+                                <p class="pb-4">Yes, the universities we partner with offer 100% English medium curriculum specifically designed for international students.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 3 -->
+                        <div class="border border-gray-200 rounded-md bg-white overflow-hidden shadow-sm">
+                            <button class="accordion-btn w-full px-6 py-4 text-left font-semibold text-primary flex justify-between items-center focus:outline-none">
+                                What about MCI / FMGE preparation?
+                                <span class="icon-plus text-accent text-xl leading-none">+</span>
+                            </button>
+                            <div class="accordion-content bg-gray-50 px-6 text-gray-600 text-sm">
+                                <p class="pb-4">Elite Education ensures that our partner universities provide integrated coaching for FMGE/NEXT exams starting from the early years of your medical program.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 4 -->
+                        <div class="border border-gray-200 rounded-md bg-white overflow-hidden shadow-sm">
+                            <button class="accordion-btn w-full px-6 py-4 text-left font-semibold text-primary flex justify-between items-center focus:outline-none">
+                                What is the eligibility criteria?
+                                <span class="icon-plus text-accent text-xl leading-none">+</span>
+                            </button>
+                            <div class="accordion-content bg-gray-50 px-6 text-gray-600 text-sm">
+                                <p class="pb-4">Students must have completed 10+2 with PCB (Physics, Chemistry, Biology) with at least 50% aggregate marks, and must have qualified the NEET-UG exam.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div>
+                    <div class="bg-white rounded-xl shadow-2xl p-8 border-t-8 border-accent">
+                        <h3 class="text-2xl font-bold font-serif text-primary mb-2">Book Free Consultation</h3>
+                        <p class="text-gray-500 mb-6 text-sm">Fill in your details and our expert medical counselors will get back to you within 24 hours.</p>
+                        
+                        <form id="lead-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent">
+                            </div>
+                            <div>
+                                <label for="university" class="block text-sm font-medium text-gray-700">Interested University (Optional)</label>
+                                <select id="university" name="university" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent bg-white">
+                                    <option value="">-- Select an Option --</option>
+                                    <option value="perm">Perm State Medical University</option>
+                                    <option value="mari">Mari State Medical University</option>
+                                    <option value="tver">Tver State Medical University</option>
+                                    <option value="orenburg">Orenburg State Medical University</option>
+                                    <option value="undecided">Not Sure Yet</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-sm shadow-sm text-lg font-bold text-primary bg-accent hover:bg-yellow-500 hover:shadow-gold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent mt-6">
+                                Submit Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer Section -->
+    <footer class="bg-primary text-white pt-16 pb-8 border-t-4 border-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Brand Summary -->
+                <div>
+                    <div class="flex items-center mb-4 space-x-3">
+                        <img src="images/logo.png" alt="Elite Education logo" class="h-12 w-auto object-contain rounded-md border border-gray-200 shadow-sm">
+                        <div>
+                            <span class="font-serif text-3xl font-bold tracking-wide">ELITE</span>
+                            <span class="font-sans text-xs font-semibold text-accent ml-2 mt-2 uppercase tracking-widest block">Education</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        Your Trusted Study Abroad Partner. We specialize in providing transparent, end-to-end admission guidance for aspiring medical students aiming for excellence in Russia.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <a href="#home" class="text-gray-400 hover:text-accent transition-colors">
+                            <img src="images/logo.png" alt="Elite Education logo" class="h-6 w-auto object-contain rounded-sm border border-white/20 bg-white">
+                        </a>
+                        <a href="https://www.instagram.com/_elite_education" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-accent transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-accent transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-serif font-bold text-accent mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors text-sm">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors text-sm">About Us</a></li>
+                        <li><a href="#universities" class="text-gray-300 hover:text-white transition-colors text-sm">Top Universities</a></li>
+                        <li><a href="#process" class="text-gray-300 hover:text-white transition-colors text-sm">Admission Process</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors text-sm">Contact & Consultation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <h4 class="text-lg font-serif font-bold text-accent mb-4">Contact Details</h4>
+                    <ul class="space-y-4">
+                                <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span class="text-gray-300 text-sm">Mumbai, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-accent mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <a href="tel:+918082777425" class="text-gray-300 text-sm hover:text-accent transition-colors">+91 80827 77425</a>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-accent mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <a href="mailto:info@eliteducation.in" class="text-gray-300 text-sm hover:text-accent transition-colors">info@eliteducation.in</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 text-center">
+                <p class="text-gray-400 text-sm">&copy; 2026 Elite Education. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ Accordion Logic
+        const accordions = document.querySelectorAll('.accordion-btn');
+        
+        accordions.forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.toggle('active');
+                
+                // Toggle icon
+                const icon = this.querySelector('.icon-plus');
+                if (this.classList.contains('active')) {
+                    icon.textContent = '−';
+                } else {
+                    icon.textContent = '+';
+                }
+
+                // Toggle content visibility
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    content.style.paddingTop = '0px';
+                    content.style.paddingBottom = '0px';
+                } else {
+                    content.style.paddingTop = '1rem';
+                    content.style.paddingBottom = '1rem';
+                    content.style.maxHeight = content.scrollHeight + 32 + "px"; // 32px for padding
+                }
+            });
+        });
+
+        // Form submission to WhatsApp
+        document.getElementById('lead-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const universitySelect = document.getElementById('university');
+            const university = universitySelect.options[universitySelect.selectedIndex].text;
+            
+            const message = `Hello Elite Education! I would like to book a free consultation.%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Phone:* ${phone}%0A*Interested University:* ${university}`;
+            
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/79991150476?text=${message}`, '_blank');
+        });
+
+        const universityData = {
+            perm: {
+                label: 'Perm State Medical University',
+                title: 'Perm State Medical University',
+                description: 'Founded in 1916, Perm State Medical University offers an affordable English-medium MBBS program with strong clinical rotations, FMGE/NEXT support, and a recognized international medical degree.',
+                tuition: '₹4 - 5 Lakh / year',
+                hostel: '₹10,000 - 15,000 / month',
+                total: '₹24 - 30 Lakh',
+                image: 'https://images.pexels.com/photos/256493/pexels-photo-256493.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=1600',
+                highlights: [
+                    'Recognized by NMC, WHO, and ECFMG.',
+                    'Integrated FMGE/NEXT coaching from first year.',
+                    'Secure campus hostels with Indian-friendly meal options.',
+                    'Strong clinical training through university hospitals.'
+                ],
+                details: [
+                    'WHO and NMC approved MBBS degree accepted in India.',
+                    '6-year course includes a mandatory clinical internship.',
+                    'English-medium teaching with optional Russian classes.',
+                    'Hostel mess with Indian meals and laundry services.'
+                ]
+            },
+            mari: {
+                label: 'Mari State Medical University',
+                title: 'Mari State Medical University',
+                description: 'Mari State Medical University is known for strong FMGE support, affordability, and a supportive campus environment for international students.',
+                tuition: '₹4 - 5 Lakh / year',
+                hostel: '₹10,000 - 15,000 / month',
+                total: '₹24 - 30 Lakh',
+                image: 'https://images.pexels.com/photos/356079/pexels-photo-356079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=1600',
+                highlights: [
+                    'Excellent FMGE preparation and exam support.',
+                    'English-medium curriculum designed for global students.',
+                    'Safe hostels with shared study spaces and meal options.',
+                    'Indian student support and local orientation assistance.'
+                ],
+                details: [
+                    'Recognized by WHO, NMC, and other international organizations.',
+                    'Strong focus on FMGE/NEXT preparation for Indian students.',
+                    'Hostels with good security, food courts, and study zones.',
+                    'Student counselling for admission, visa, and travel planning.'
+                ]
+            },
+            tver: {
+                label: 'Tver State Medical University',
+                title: 'Tver State Medical University',
+                description: 'Tver State Medical University provides a modern campus near Moscow, advanced labs, and strong practical medical exposure for international MBBS students.',
+                tuition: '₹4.2 - 5 Lakh / year',
+                hostel: '₹10,000 - 15,000 / month',
+                total: '₹25 - 30 Lakh',
+                image: 'https://images.pexels.com/photos/356079/pexels-photo-356079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=1600',
+                highlights: [
+                    'Close proximity to Moscow for transfer and exposure.',
+                    'High-tech clinical labs and research facilities.',
+                    'Indian student cell and local support services.',
+                    'Secure campus housing with communal study areas.'
+                ],
+                details: [
+                    'WHO and NMC recognized, with strong global recognition.',
+                    '6-year MBBS includes internship at university hospitals.',
+                    'English-medium teaching with Russian language support classes.',
+                    'Modern hostels with Indian mess food and monthly laundry service.'
+                ]
+            },
+            orenburg: {
+                label: 'Orenburg State Medical University',
+                title: 'Orenburg State Medical University',
+                description: 'Orenburg State Medical University offers an internationally recognized MBBS degree with practical training and strong support for Indian learners.',
+                tuition: '₹4 - 5 Lakh / year',
+                hostel: '₹10,000 - 15,000 / month',
+                total: '₹24 - 30 Lakh',
+                image: 'https://images.pexels.com/photos/234527/pexels-photo-234527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=1600',
+                highlights: [
+                    'Recognized by NMC and WHO.',
+                    'Heavy focus on clinical exposure from the early semesters.',
+                    'Affordable student living with safety and transport support.',
+                    'Experienced faculty and international curriculum.'
+                ],
+                details: [
+                    'Recognized by WHO, NMC and ECFMG for global practice.',
+                    '6-year MBBS program includes mandatory internship.',
+                    'English-medium teaching with Russian language support.',
+                    'On-campus hostel facilities with Indian food options and Wi-Fi.'
+                ]
+            },
+            pskov: {
+                label: 'Pskov State Medical University',
+                title: 'Pskov State Medical University',
+                description: 'Pskov State Medical University is a cost-effective choice for Indian students, offering safe hostel living, English courses, and strong international student support.',
+                tuition: '₹4 - 5 Lakh / year',
+                hostel: '₹10,000 - 15,000 / month',
+                total: '₹24 - 30 Lakh',
+                image: 'https://images.pexels.com/photos/276667/pexels-photo-276667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=1600',
+                highlights: [
+                    'Budget-friendly tuition for Indian students.',
+                    'Secure campus hostels with good food options.',
+                    'Strong student services and visa support.',
+                    'Comprehensive MBBS curriculum with practical training.'
+                ],
+                details: [
+                    'Recognized by WHO, NMC, and international accreditation bodies.',
+                    'On-campus hostel with mess and high-speed internet.',
+                    'English-medium classes and student activity clubs.',
+                    'Close student support for visa, health, and travel.'
+                ]
+            }
+        };
+
+        const modal = document.getElementById('university-modal');
+        const modalClose = document.getElementById('modal-close');
+        const modalImage = document.getElementById('modal-image');
+        const modalTitle = document.getElementById('modal-title');
+        const modalLabel = document.getElementById('modal-label');
+        const modalDescription = document.getElementById('modal-description');
+        const modalTuition = document.getElementById('modal-tuition');
+        const modalHostel = document.getElementById('modal-hostel');
+        const modalTotal = document.getElementById('modal-total');
+        const modalHighlights = document.getElementById('modal-highlights');
+        const modalDetails = document.getElementById('modal-details');
+
+        document.querySelectorAll('[data-university]').forEach(button => {
+            button.addEventListener('click', () => {
+                const key = button.getAttribute('data-university');
+                const data = universityData[key];
+                if (!data) return;
+
+                modal.classList.remove('hidden');
+                modalImage.src = data.image;
+                modalImage.alt = data.label;
+                modalTitle.textContent = data.title;
+                modalLabel.textContent = data.label;
+                modalDescription.textContent = data.description;
+                modalTuition.textContent = data.tuition;
+                modalHostel.textContent = data.hostel;
+                modalTotal.textContent = data.total;
+                modalHighlights.innerHTML = data.highlights.map(item => `<li>${item}</li>`).join('');
+                modalDetails.innerHTML = data.details ? data.details.map(item => `<li>${item}</li>`).join('') : '';
+            });
+        });
+
+        modalClose.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+    </script>
+    <!-- Floating Contact Buttons -->
+    <div class="fixed bottom-6 right-6 flex flex-col space-y-4 z-50">
+        <a href="https://wa.me/79991150476" target="_blank" aria-label="Chat on WhatsApp" class="bg-[#25D366] text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        </a>
+        <a href="tel:+918082777425" aria-label="Call Now" class="bg-primary border-2 border-accent text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+        </a>
+    </div>
+</body>
+</html>
